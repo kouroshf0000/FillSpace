@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Spaces - FillSpace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="browse.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M12 28V18H20V28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+                <span>FillSpace</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="browse-spaces.html" class="active">Find a Space</a></li>
+                <li><a href="list-property.html">List Property</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="browse-spaces.html" class="btn-outline">Browse Spaces</a>
+                <a href="list-property.html" class="btn-primary">List Your Space</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Hero -->
+    <section class="search-hero">
+        <div class="container">
+            <h1>Find Your Perfect Space</h1>
+            <p>Browse flexible commercial rentals available for 1-6 months</p>
+            
+            <div class="search-bar-container">
+                <div class="search-bar">
+                    <div class="search-input-group">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM19 19l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <input type="text" id="searchInput" placeholder="Search by location, neighborhood, or keyword..." />
+                    </div>
+                    <button class="btn-primary" onclick="performSearch()">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters & Results -->
+    <section class="browse-section">
+        <div class="container">
+            <div class="browse-layout">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <div class="filters-header">
+                        <h3>Filters</h3>
+                        <button class="btn-text" onclick="clearFilters()">Clear All</button>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Space Type</h4>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="type" value="retail" onchange="applyFilters()">
+                            <span>Retail Storefront</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="type" value="office" onchange="applyFilters()">
+                            <span>Office Space</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="type" value="event" onchange="applyFilters()">
+                            <span>Event Venue</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="type" value="studio" onchange="applyFilters()">
+                            <span>Studio/Creative</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="type" value="restaurant" onchange="applyFilters()">
+                            <span>Restaurant/Food</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Price Range</h4>
+                        <div class="price-inputs">
+                            <input type="number" id="minPrice" placeholder="Min" onchange="applyFilters()">
+                            <span>—</span>
+                            <input type="number" id="maxPrice" placeholder="Max" onchange="applyFilters()">
+                        </div>
+                        <div class="price-presets">
+                            <button class="price-tag" onclick="setPriceRange(0, 2000)">Under $2K</button>
+                            <button class="price-tag" onclick="setPriceRange(2000, 5000)">$2K - $5K</button>
+                            <button class="price-tag" onclick="setPriceRange(5000, 10000)">$5K - $10K</button>
+                            <button class="price-tag" onclick="setPriceRange(10000, 999999)">$10K+</button>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Square Footage</h4>
+                        <div class="price-inputs">
+                            <input type="number" id="minSqft" placeholder="Min sq ft" onchange="applyFilters()">
+                            <span>—</span>
+                            <input type="number" id="maxSqft" placeholder="Max sq ft" onchange="applyFilters()">
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Location</h4>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="location" value="back-bay" onchange="applyFilters()">
+                            <span>Back Bay</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="location" value="seaport" onchange="applyFilters()">
+                            <span>Seaport</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="location" value="cambridge" onchange="applyFilters()">
+                            <span>Cambridge</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="location" value="south-end" onchange="applyFilters()">
+                            <span>South End</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="location" value="downtown" onchange="applyFilters()">
+                            <span>Downtown</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Availability</h4>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="availability" value="immediate" onchange="applyFilters()">
+                            <span>Available Now</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="availability" value="30-days" onchange="applyFilters()">
+                            <span>Within 30 Days</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="availability" value="60-days" onchange="applyFilters()">
+                            <span>Within 60 Days</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Amenities</h4>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="amenity" value="wifi" onchange="applyFilters()">
+                            <span>WiFi Included</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="amenity" value="parking" onchange="applyFilters()">
+                            <span>Parking Available</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="amenity" value="utilities" onchange="applyFilters()">
+                            <span>Utilities Included</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="amenity" value="furnished" onchange="applyFilters()">
+                            <span>Furnished</span>
+                        </label>
+                    </div>
+                </aside>
+
+                <!-- Results Grid -->
+                <div class="results-container">
+                    <div class="results-header">
+                        <div class="results-count">
+                            <span id="resultsCount">12</span> spaces available
+                        </div>
+                        <div class="sort-dropdown">
+                            <label>Sort by:</label>
+                            <select id="sortSelect" onchange="applySorting()">
+                                <option value="recommended">Recommended</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="sqft-low">Size: Small to Large</option>
+                                <option value="sqft-high">Size: Large to Small</option>
+                                <option value="newest">Newest First</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="spaces-grid" id="spacesGrid">
+                        <!-- Spaces will be dynamically loaded here -->
+                    </div>
+
+                    <div class="pagination">
+                        <button class="btn-outline" disabled>← Previous</button>
+                        <div class="page-numbers">
+                            <button class="page-btn active">1</button>
+                            <button class="page-btn">2</button>
+                            <button class="page-btn">3</button>
+                        </div>
+                        <button class="btn-outline">Next →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M12 28V18H20V28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        </svg>
+                        <span>FillSpace</span>
+                    </div>
+                    <p>Turning vacancy into revenue through flexible mid-term commercial rentals.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>For Property Owners</h4>
+                    <ul>
+                        <li><a href="list-property.html">List Your Space</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>For Tenants</h4>
+                    <ul>
+                        <li><a href="browse-spaces.html">Browse Spaces</a></li>
+                        <li><a href="how-it-works.html">Rental Process</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FillSpace, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="property-data.js"></script>
+    <script src="browse.js"></script>
+</body>
+</html>

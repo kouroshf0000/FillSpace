@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Your Property - FillSpace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2L2 12V30H12V20H20V30H30V12L16 2Z" fill="currentColor"/>
+                </svg>
+                <span>FillSpace</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="browse-spaces.html">Find a Space</a></li>
+                <li><a href="list-property.html" class="active">List Property</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="browse-spaces.html" class="btn-outline">Browse Spaces</a>
+                <a href="list-property.html" class="btn-primary">List Your Space</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content" style="grid-template-columns: 1fr; text-align: center; max-width: 900px; margin: 0 auto;">
+            <div class="hero-text">
+                <h1 class="hero-title">Turn Vacant Space Into Revenue</h1>
+                <p class="hero-description">
+                    Fill your vacant commercial properties with vetted short-term tenants. Earn revenue while searching for long-term leases.
+                </p>
+                <div class="hero-buttons" style="justify-content: center;">
+                    <a href="#list-form" class="btn-primary btn-lg">List Your Property</a>
+                    <a href="how-it-works.html" class="btn-secondary btn-lg">How It Works</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Property Owner Benefits</span>
+                <h2>Why List With FillSpace?</h2>
+            </div>
+
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-number">💰</div>
+                    <h3>Recover Lost Revenue</h3>
+                    <p>Average vacancy costs $51,000 in lost rent. Fill the gap with flexible mid-term tenants while you search for permanent leases.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">✓</div>
+                    <h3>Vetted Tenants Only</h3>
+                    <p>All tenants undergo credit checks, business verification, and background screening. You maintain final approval.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">🛡️</div>
+                    <h3>Protected & Insured</h3>
+                    <p>Integrated insurance coverage, automated contracts, and clear 30-day exit terms protect your property.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Simple Pricing</span>
+                <h2>Just 2% Listing Fee</h2>
+                <p>No upfront costs. We only earn when you do.</p>
+            </div>
+
+            <div class="problem-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); max-width: 1000px; margin: 0 auto;">
+                <div class="problem-card">
+                    <h3>Free Tier</h3>
+                    <div class="stat-highlight" style="font-size: 2rem; margin: 1rem 0;">2% Fee</div>
+                    <p><strong>Per successful booking</strong></p>
+                    <ul style="text-align: left; margin-top: 1rem; color: var(--text-secondary); line-height: 2;">
+                        <li>✓ Unlimited listings</li>
+                        <li>✓ Tenant screening</li>
+                        <li>✓ Automated contracts</li>
+                        <li>✓ Payment processing</li>
+                        <li>✓ Insurance integration</li>
+                    </ul>
+                </div>
+
+                <div class="problem-card" style="border: 2px solid var(--orange-accent);">
+                    <h3>Pro Plan</h3>
+                    <div class="stat-highlight" style="font-size: 2rem; margin: 1rem 0;">$75/mo</div>
+                    <p><strong>For property management firms</strong></p>
+                    <ul style="text-align: left; margin-top: 1rem; color: var(--text-secondary); line-height: 2;">
+                        <li>✓ Everything in Free</li>
+                        <li>✓ Portfolio management</li>
+                        <li>✓ Advanced analytics</li>
+                        <li>✓ Bulk uploads</li>
+                        <li>✓ API access</li>
+                        <li>✓ Dedicated support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listing Form -->
+    <section id="list-form" class="solution-section">
+        <div class="container" style="max-width: 700px;">
+            <div class="section-header">
+                <span class="section-tag">Get Started</span>
+                <h2>List Your Property</h2>
+                <p>Fill out the form below and we'll contact you within 24 hours</p>
+            </div>
+
+            <div style="background: var(--white); padding: 2.5rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                <form id="listingForm" onsubmit="submitListing(event)">
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Your Name *</label>
+                        <input type="text" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Email *</label>
+                        <input type="email" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Phone *</label>
+                        <input type="tel" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Company/Organization</label>
+                        <input type="text" style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Property Address *</label>
+                        <input type="text" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Property Type *</label>
+                        <select required style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                            <option value="">Select type...</option>
+                            <option>Retail Storefront</option>
+                            <option>Office Space</option>
+                            <option>Event Venue</option>
+                            <option>Restaurant/Food Service</option>
+                            <option>Studio/Creative Space</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Square Footage *</label>
+                            <input type="number" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Monthly Rent *</label>
+                            <input type="number" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Number of Properties</label>
+                        <select style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem;">
+                            <option>1 property</option>
+                            <option>2-5 properties</option>
+                            <option>6-10 properties</option>
+                            <option>10+ properties</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-primary);">Additional Information</label>
+                        <textarea rows="4" style="width: 100%; padding: 0.75rem; border: 1px solid var(--light-gray); border-radius: var(--radius-sm); font-size: 1rem; resize: vertical;" placeholder="Tell us more about your property, availability, or any questions you have..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-lg" style="width: 100%;">Submit Property Listing</button>
+                    
+                    <p style="margin-top: 1rem; text-align: center; color: var(--text-secondary); font-size: 0.9rem;">
+                        We'll review your submission and contact you within 24 hours.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial-section">
+        <div class="container-narrow">
+            <div class="testimonial-card">
+                <div class="quote-mark">"</div>
+                <p class="testimonial-quote">
+                    Filling in our spaces while we look for long-term tenants would provide considerable upside across all our properties.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <div class="author-name">Richard Cohen</div>
+                        <div class="author-title">CGI Management</div>
+                        <div class="author-company">1M+ sq ft Commercial Real Estate Portfolio</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 2L2 12V30H12V20H20V30H30V12L16 2Z" fill="currentColor"/>
+                        </svg>
+                        <span>FillSpace</span>
+                    </div>
+                    <p>Turning vacancy into revenue through flexible mid-term commercial rentals.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>For Property Owners</h4>
+                    <ul>
+                        <li><a href="list-property.html">List Your Space</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>For Tenants</h4>
+                    <ul>
+                        <li><a href="browse-spaces.html">Browse Spaces</a></li>
+                        <li><a href="how-it-works.html">Rental Process</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 FillSpace, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function submitListing(event) {
+            event.preventDefault();
+            alert('Thank you for your submission! We\'ll contact you within 24 hours to discuss listing your property.\n\nIn a production environment, this form would send your information to our team.');
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

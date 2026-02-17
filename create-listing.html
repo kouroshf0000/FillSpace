@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Listing - FillSpace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+            <div class="dashboard-brand">
+                <a href="index.html" class="logo">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    </svg>
+                    <span>FillSpace</span>
+                </a>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="dashboard-owner.html">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                    Dashboard
+                </a></li>
+                <li><a href="owner-listings.html">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                    My Listings
+                </a></li>
+                <li><a href="owner-bookings.html">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    Booking Requests
+                </a></li>
+                <li><a href="#">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                    Analytics
+                </a></li>
+                <li style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
+                    <a href="#" onclick="logout()">
+                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
+                        Log out
+                    </a>
+                </li>
+            </ul>
+        </aside>
+        
+        <main class="dashboard-main">
+            <div class="dashboard-header">
+                <h1>Create New Listing</h1>
+                <p style="color: var(--text-secondary);">List your commercial property in minutes</p>
+            </div>
+
+            <form onsubmit="createListing(event)" class="dashboard-section" style="max-width: 900px;">
+                <h2 style="margin-bottom: 2rem;">Property Details</h2>
+                
+                <div class="form-group">
+                    <label>Property Name *</label>
+                    <input type="text" required placeholder="e.g., Downtown Retail Storefront">
+                </div>
+
+                <div class="form-group">
+                    <label>Description *</label>
+                    <textarea rows="4" required placeholder="Describe your space, its features, and what makes it special..."></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Property Type *</label>
+                        <select required>
+                            <option value="">Select type...</option>
+                            <option>Retail Storefront</option>
+                            <option>Office Space</option>
+                            <option>Event Venue</option>
+                            <option>Creative Studio</option>
+                            <option>Restaurant/Food Service</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Square Footage *</label>
+                        <input type="number" required placeholder="1200">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Full Address *</label>
+                    <input type="text" required placeholder="123 Main St, Boston, MA 02101">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Neighborhood</label>
+                        <select>
+                            <option>Select...</option>
+                            <option>Back Bay</option>
+                            <option>Seaport</option>
+                            <option>Cambridge</option>
+                            <option>South End</option>
+                            <option>Downtown</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Availability *</label>
+                        <select required>
+                            <option>Available Now</option>
+                            <option>Available in 30 Days</option>
+                            <option>Available in 60 Days</option>
+                        </select>
+                    </div>
+                </div>
+
+                <h2 style="margin: 2rem 0 1.5rem;">Pricing</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Monthly Rent *</label>
+                        <input type="number" required placeholder="3500">
+                        <small class="form-hint">FillSpace takes a 2% service fee</small>
+                    </div>
+                    <div class="form-group">
+                        <label>Security Deposit</label>
+                        <input type="number" placeholder="3500">
+                        <small class="form-hint">Typically one month's rent</small>
+                    </div>
+                </div>
+
+                <h2 style="margin: 2rem 0 1.5rem;">Amenities</h2>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="wifi">
+                        <span>High-Speed WiFi</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="parking">
+                        <span>Parking Available</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="utilities">
+                        <span>Utilities Included</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="furnished">
+                        <span>Furnished</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="hvac">
+                        <span>HVAC System</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="security">
+                        <span>Security System</span>
+                    </label>
+                </div>
+
+                <h2 style="margin: 2rem 0 1.5rem;">Acceptable Uses</h2>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="retail">
+                        <span>Retail/Shop</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="office">
+                        <span>Office/Workspace</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="popup">
+                        <span>Pop-up Store</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="events">
+                        <span>Events</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="photo">
+                        <span>Photography</span>
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="art">
+                        <span>Art Gallery</span>
+                    </label>
+                </div>
+
+                <h2 style="margin: 2rem 0 1.5rem;">Photos</h2>
+
+                <div class="form-group">
+                    <label>Upload Photos</label>
+                    <input type="file" multiple accept="image/*" style="padding: 0.5rem;">
+                    <small class="form-hint">Upload up to 10 photos. First photo will be the cover image.</small>
+                </div>
+
+                <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border-color); display: flex; gap: 1rem;">
+                    <button type="submit" class="btn-primary">Publish Listing</button>
+                    <button type="button" class="btn-outline" onclick="window.location.href='owner-listings.html'">Cancel</button>
+                </div>
+            </form>
+        </main>
+    </div>
+    <script src="auth.js"></script>
+    <script>
+        if (!FillSpaceAuth.isOwner()) window.location.href = 'login.html';
+        function createListing(e) {
+            e.preventDefault();
+            alert('Listing created successfully! 🎉\n\nIn production, this would:\n- Upload photos\n- Generate property ID\n- Add to database\n- Make it live on the site');
+            window.location.href = 'owner-listings.html';
+        }
+    </script>
+</body>
+</html>
