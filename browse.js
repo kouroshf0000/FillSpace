@@ -354,7 +354,27 @@ function applySorting() {
     renderSpaces(filteredSpaces);
 }
 
-// View space details (placeholder function)
+// View space details on the property detail page
 function viewSpace(id) {
-    alert(`Viewing details for space ID: ${id}\n\nIn a full implementation, this would navigate to a detailed page for this property.`);
+    const propertyIdMap = {
+        1: 'FS-001-BB-2026',
+        2: 'FS-002-CAM-2026',
+        3: 'FS-003-SEA-2026',
+        4: 'FS-004-SE-2026',
+        5: 'FS-005-KEN-2026',
+        6: 'FS-006-DT-2026',
+        7: 'FS-007-NEW-2026',
+        8: 'FS-008-SEA-2026',
+        9: 'FS-009-CEN-2026',
+        10: 'FS-010-SE-2026',
+        11: 'FS-011-BB-2026',
+        12: 'FS-012-DT-2026'
+    };
+
+    const mappedId = propertyIdMap[id];
+    if (!mappedId) {
+        return;
+    }
+
+    window.location.href = `property-detail.html?id=${mappedId}`;
 }

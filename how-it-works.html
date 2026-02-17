@@ -3,284 +3,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How It Works - FillSpace</title>
+    <title>How It Works | FillSpace</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M16 2L2 12V30H12V20H20V30H30V12L16 2Z" fill="currentColor"/>
+                <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 28V18H20V28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
                 <span>FillSpace</span>
             </a>
             <ul class="nav-links">
                 <li><a href="browse-spaces.html">Find a Space</a></li>
                 <li><a href="list-property.html">List Property</a></li>
-                <li><a href="how-it-works.html" class="active">How It Works</a></li>
+                <li><a class="active" href="how-it-works.html">How It Works</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
-            <div class="nav-cta">
-                <a href="browse-spaces.html" class="btn-outline">Browse Spaces</a>
-                <a href="list-property.html" class="btn-primary">List Your Space</a>
+            <div class="nav-cta" id="navCTA">
+                <a href="login.html" class="btn-outline">Log in</a>
+                <a href="signup.html" class="btn-primary">Sign up</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero -->
     <section class="hero">
-        <div class="hero-content" style="grid-template-columns: 1fr; text-align: center; max-width: 900px; margin: 0 auto;">
-            <div class="hero-text">
-                <h1 class="hero-title">How FillSpace Works</h1>
-                <p class="hero-description">
-                    A simple, secure process that connects property owners with qualified tenants in days, not months.
-                </p>
+        <div class="hero-content" style="grid-template-columns: 1fr;">
+            <div class="hero-text" style="max-width: 860px; margin: 0 auto; text-align: center;">
+                <p class="hero-subtitle">Operational model</p>
+                <h1 class="hero-title">How FillSpace works for both sides of the marketplace</h1>
+                <p class="hero-description">A practical flow designed to close vacant inventory faster and help operators launch with lower risk.</p>
             </div>
         </div>
     </section>
 
-    <!-- For Tenants Process -->
     <section class="solution-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">For Tenants</span>
-                <h2>From Search to Move-In in Days</h2>
+                <span class="section-tag">For operators</span>
+                <h2>From discovery to move-in</h2>
             </div>
-
             <div class="process-grid">
                 <div class="process-step">
                     <div class="step-number">1</div>
-                    <h3>Browse & Request</h3>
-                    <p>Search our curated marketplace for spaces that fit your needs. Filter by location, size, price, and amenities. Submit a booking request with your business details.</p>
+                    <h3>Browse and filter</h3>
+                    <p>Search by neighborhood, size, and budget to shortlist spaces that fit your concept.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">2</div>
-                    <h3>Get Approved</h3>
-                    <p>Property owners review your application within 48 hours. We handle credit checks and business verification to streamline the process.</p>
+                    <h3>Submit request</h3>
+                    <p>Send your intended term, business details, and preferred move-in window.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">3</div>
-                    <h3>Sign & Pay</h3>
-                    <p>Review and e-sign your lease agreement. Make your first payment securely through our platform. Insurance is automatically included.</p>
+                    <h3>Owner review</h3>
+                    <p>Property owners review qualifications and approve bookings aligned with their strategy.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">4</div>
-                    <h3>Move In & Grow</h3>
-                    <p>Get your keys and start building your business. Enjoy flexible terms with 30-day rolling notice after your initial commitment period.</p>
+                    <h3>Launch and operate</h3>
+                    <p>Complete onboarding, move in quickly, and execute with 1-6 month flexibility.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- For Owners Process -->
     <section class="problem-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">For Property Owners</span>
-                <h2>List Once, Earn While You Wait</h2>
+                <span class="section-tag">For owners</span>
+                <h2>From vacancy to active revenue</h2>
             </div>
-
             <div class="process-grid">
                 <div class="process-step">
                     <div class="step-number">1</div>
-                    <h3>List Your Space</h3>
-                    <p>Create a listing in minutes with photos, details, and your pricing. Set your availability and preferred tenant types.</p>
+                    <h3>Create listing</h3>
+                    <p>Add photos, details, lease preferences, and target monthly economics.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">2</div>
-                    <h3>Review Applications</h3>
-                    <p>Receive qualified applications from verified tenants. We provide credit reports, business verification, and background checks. You maintain final approval.</p>
+                    <h3>Review requests</h3>
+                    <p>Screen candidate operators and approve the right fit for your asset and timing.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">3</div>
-                    <h3>Automated Onboarding</h3>
-                    <p>Once you approve a tenant, we generate lease agreements, process payments, and coordinate insurance—all automatically.</p>
+                    <h3>Finalize terms</h3>
+                    <p>Confirm duration, move-in timeline, and operating constraints through platform flow.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">4</div>
-                    <h3>Earn Revenue</h3>
-                    <p>Receive monthly payments while maintaining flexibility. 30-day exit clause protects you if you find a long-term tenant.</p>
+                    <h3>Monetize vacancy</h3>
+                    <p>Generate interim income while preserving optionality for long-term lease decisions.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Legal Framework -->
     <section class="solution-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Legal Protection</span>
-                <h2>Built on a Solid Legal Framework</h2>
-                <p>Inspired by Airbnb's residential model, adapted for commercial real estate</p>
+                <span class="section-tag">Platform components</span>
+                <h2>What FillSpace manages in the workflow</h2>
             </div>
-
             <div class="solution-grid">
-                <div class="solution-card">
-                    <div class="solution-number">📄</div>
-                    <h3>Automated Contracts</h3>
-                    <p>Pre-vetted lease agreements with state-specific compliance. E-signature enabled for fast execution. No lawyers needed for standard terms.</p>
-                </div>
-                <div class="solution-card">
-                    <div class="solution-number">🛡️</div>
-                    <h3>Insurance Protection</h3>
-                    <p>Third-party liability coverage included with every booking. Protects against damages, accidents, and unexpected issues.</p>
-                </div>
-                <div class="solution-card">
-                    <div class="solution-number">🔒</div>
-                    <h3>Protected Occupancy</h3>
-                    <p>Minimum 30-45 day initial term provides stability. Rolling 30-day notice after initial period maintains flexibility for both parties.</p>
-                </div>
+                <article class="solution-card">
+                    <div class="solution-number">A</div>
+                    <h3>Qualification layer</h3>
+                    <p>Operator profiles, business context, and verification checkpoints reduce approval friction.</p>
+                </article>
+                <article class="solution-card">
+                    <div class="solution-number">B</div>
+                    <h3>Standardized terms</h3>
+                    <p>Clear mid-term agreement structure keeps expectations aligned for both parties.</p>
+                </article>
+                <article class="solution-card">
+                    <div class="solution-number">C</div>
+                    <h3>Booking economics</h3>
+                    <p>Transparent rent, fee, and deposit logic supports predictable decision-making.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Key Features -->
-    <section class="problem-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Platform Features</span>
-                <h2>Everything You Need, Built In</h2>
-            </div>
-
-            <div class="problem-grid">
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <circle cx="24" cy="16" r="6" stroke="currentColor" stroke-width="2"/>
-                            <path d="M12 34C12 28.5 16.5 24 24 24C31.5 24 36 28.5 36 34" stroke="currentColor" stroke-width="2"/>
-                        </svg>
-                    </div>
-                    <h3>Tenant Screening</h3>
-                    <p>Comprehensive credit checks, business verification, and background screening for all applicants.</p>
-                </div>
-
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <rect x="12" y="12" width="24" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
-                            <path d="M18 22L22 26L30 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3>Secure Payments</h3>
-                    <p>Automated monthly payments with instant transfers. Escrow protection for security deposits.</p>
-                </div>
-
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <rect x="8" y="14" width="32" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
-                            <path d="M8 22H40" stroke="currentColor" stroke-width="2"/>
-                            <circle cx="14" cy="28" r="1" fill="currentColor"/>
-                        </svg>
-                    </div>
-                    <h3>Digital Contracts</h3>
-                    <p>E-signature enabled, legally binding agreements. State-specific compliance built in.</p>
-                </div>
-
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <circle cx="24" cy="24" r="12" stroke="currentColor" stroke-width="2"/>
-                            <path d="M24 18V24L28 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3>24/7 Support</h3>
-                    <p>Dedicated support team for both owners and tenants. Dispute resolution when needed.</p>
-                </div>
-
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <rect x="12" y="12" width="24" height="24" stroke="currentColor" stroke-width="2"/>
-                            <path d="M12 20H36M20 12V36" stroke="currentColor" stroke-width="2"/>
-                        </svg>
-                    </div>
-                    <h3>Portfolio Management</h3>
-                    <p>Manage multiple properties from one dashboard. Analytics and reporting included.</p>
-                </div>
-
-                <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <path d="M12 28L24 16L36 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M18 34V24H30V34" stroke="currentColor" stroke-width="2"/>
-                        </svg>
-                    </div>
-                    <h3>No Buildout Required</h3>
-                    <p>Tenants use spaces as-is to protect property value. Plug-and-play business model.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Ready to Get Started?</h2>
-                <p>Join property owners and entrepreneurs using FillSpace</p>
+                <h2>Ready to start?</h2>
+                <p>Choose your side of the marketplace and get moving in minutes.</p>
                 <div class="cta-buttons">
-                    <a href="browse-spaces.html" class="btn-primary btn-lg">Find a Space</a>
-                    <a href="list-property.html" class="btn-white btn-lg">List Your Property</a>
+                    <a href="browse-spaces.html" class="btn-primary btn-lg">Find a space</a>
+                    <a href="list-property.html" class="btn-outline btn-lg">List a property</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
                     <div class="footer-logo">
-                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M16 2L2 12V30H12V20H20V30H30V12L16 2Z" fill="currentColor"/>
+                        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 28V18H20V28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                         <span>FillSpace</span>
                     </div>
-                    <p>Turning vacancy into revenue through flexible mid-term commercial rentals.</p>
+                    <p>Marketplace for mid-term commercial rentals.</p>
                 </div>
-
                 <div class="footer-col">
-                    <h4>For Property Owners</h4>
+                    <h4>Marketplace</h4>
                     <ul>
-                        <li><a href="list-property.html">List Your Space</a></li>
-                        <li><a href="how-it-works.html">How It Works</a></li>
-                        <li><a href="#">Pricing</a></li>
-                        <li><a href="#">Resources</a></li>
+                        <li><a href="browse-spaces.html">Browse spaces</a></li>
+                        <li><a href="property-detail.html?id=FS-001-BB-2026">Featured listing</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-col">
-                    <h4>For Tenants</h4>
+                    <h4>Owners</h4>
                     <ul>
-                        <li><a href="browse-spaces.html">Browse Spaces</a></li>
-                        <li><a href="how-it-works.html">Rental Process</a></li>
-                        <li><a href="#">Success Stories</a></li>
-                        <li><a href="#">FAQs</a></li>
+                        <li><a href="list-property.html">List property</a></li>
+                        <li><a href="dashboard-owner.html">Owner dashboard</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-col">
                     <h4>Company</h4>
                     <ul>
                         <li><a href="about.html">About</a></li>
-                        <li><a href="#">Contact</a></li>
-                        <li><a href="#">Terms</a></li>
-                        <li><a href="#">Privacy</a></li>
+                        <li><a href="signup.html">Sign up</a></li>
                     </ul>
                 </div>
             </div>
-
             <div class="footer-bottom">
                 <p>&copy; 2026 FillSpace, Inc. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
+    <script src="auth.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

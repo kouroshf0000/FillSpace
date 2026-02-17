@@ -3,18 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FillSpace - Turn Vacancy Into Revenue</title>
+    <title>FillSpace | Mid-Term Commercial Rental Marketplace</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">
                 <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                    <path d="M12 28V18H20V28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 28V18H20V28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
                 <span>FillSpace</span>
             </a>
@@ -31,42 +29,44 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <div class="hero-text">
-                <h1 class="hero-title">Turn Vacancy Into Revenue</h1>
-                <p class="hero-subtitle">The first marketplace for mid-term commercial rentals</p>
+                <p class="hero-subtitle">The mid-term layer of commercial real estate</p>
+                <h1 class="hero-title">Find or fill commercial space in 1-6 month terms.</h1>
                 <p class="hero-description">
-                    Connect vacant spaces with plug-and-play businesses. Fast, flexible, and affordable rentals from 1-6 months.
+                    FillSpace helps property owners monetize vacancy while giving operators flexible leases
+                    to launch, test, and grow physical experiences.
                 </p>
                 <div class="hero-buttons">
-                    <a href="signup.html" class="btn-primary btn-lg">Get Started Free</a>
-                    <a href="browse-spaces.html" class="btn-secondary btn-lg">Browse Spaces</a>
+                    <a href="browse-spaces.html" class="btn-primary btn-lg">Browse spaces</a>
+                    <a href="list-property.html" class="btn-secondary btn-lg">List your property</a>
                 </div>
                 <div class="hero-stats">
                     <div class="stat">
-                        <span class="stat-number">15.5%</span>
-                        <span class="stat-label">Avg Vacancy Rate</span>
+                        <span class="stat-number">6.2 months</span>
+                        <span class="stat-label">average time to fill traditional vacancy</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">$51K</span>
-                        <span class="stat-label">Lost Per Vacancy</span>
+                        <span class="stat-number">$51,000</span>
+                        <span class="stat-label">average loss per vacancy cycle</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">6+</span>
-                        <span class="stat-label">Months to Fill</span>
+                        <span class="stat-number">1-6 months</span>
+                        <span class="stat-label">flexible lease terms for operators</span>
                     </div>
                 </div>
             </div>
             <div class="hero-image">
                 <div class="hero-card">
-                    <div class="property-preview">
-                        <div class="property-image-placeholder"></div>
-                        <div class="property-info">
-                            <h4>Downtown Retail Space</h4>
-                            <p>1,200 sq ft • Boston, MA</p>
-                            <div class="property-price">$3,500<span>/month</span></div>
+                    <div class="property-image-placeholder"></div>
+                    <div class="property-info">
+                        <h4>Back Bay Storefront</h4>
+                        <p>1,200 sq ft • Retail • Available now</p>
+                        <div class="property-price">$3,500 <span>/ month</span></div>
+                        <div class="hero-buttons" style="margin-top: 0.9rem;">
+                            <a href="property-detail.html?id=FS-001-BB-2026" class="btn-primary">View listing</a>
+                            <a href="browse-spaces.html" class="btn-outline">Explore all</a>
                         </div>
                     </div>
                 </div>
@@ -74,250 +74,158 @@
         </div>
     </section>
 
-    <!-- Trust Bar -->
-    <section style="background: var(--white); padding: 2rem 0; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <section class="problem-section" style="padding-top: 2.2rem; padding-bottom: 2.2rem;">
         <div class="container">
-            <div style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 2rem; opacity: 0.6;">
-                <div style="font-weight: 600; color: var(--text-secondary);">Trusted by property owners across Boston</div>
-                <div style="font-weight: 600; color: var(--text-secondary);">✓ Verified Tenants</div>
-                <div style="font-weight: 600; color: var(--text-secondary);">✓ Secure Payments</div>
-                <div style="font-weight: 600; color: var(--text-secondary);">✓ Insurance Included</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Problem Section -->
-    <section class="problem-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">The Problem</span>
-                <h2>Property Owners & Entrepreneurs Are Trapped</h2>
-                <p>Billions lost to vacancy. Businesses blocked by inflexible leases.</p>
-            </div>
-
             <div class="problem-grid">
                 <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2"/>
-                            <path d="M24 12V24L32 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3>6+ Months to Fill Spaces</h3>
-                    <p>Property owners wait an average of 6.2 months to secure long-term tenants, leaving valuable retail and office space sitting empty.</p>
-                    <div class="stat-highlight">~$51,000 average revenue loss per vacancy</div>
+                    <h3>Built for property owners</h3>
+                    <p>Generate revenue between long-term tenants without taking on multi-year risk.</p>
+                    <span class="stat-highlight">Owner-controlled approvals</span>
                 </div>
-
                 <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <rect x="12" y="16" width="24" height="20" stroke="currentColor" stroke-width="2"/>
-                            <circle cx="24" cy="26" r="3" fill="currentColor"/>
-                            <path d="M24 29V32" stroke="currentColor" stroke-width="2"/>
-                        </svg>
-                    </div>
-                    <h3>Entrepreneurs Trapped</h3>
-                    <p>Small businesses face impossible choices: expensive 24-hour event rentals or inflexible 3+ year commercial leases.</p>
-                    <div class="stat-highlight">67% say leases block growth</div>
+                    <h3>Built for operators</h3>
+                    <p>Launch pop-ups, test neighborhoods, or run seasonal concepts with lower commitment.</p>
+                    <span class="stat-highlight">Fast move-in timelines</span>
                 </div>
-
                 <div class="problem-card">
-                    <div class="problem-icon">
-                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                            <path d="M12 32L24 20L32 28L44 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            <circle cx="24" cy="20" r="2" fill="currentColor"/>
-                            <circle cx="32" cy="28" r="2" fill="currentColor"/>
-                        </svg>
-                    </div>
-                    <h3>Growing Pop-Up Demand</h3>
-                    <p>Brands increasingly use pop-ups to test markets, build community, and create experiences. The mid-term rental gap is massive.</p>
-                    <div class="stat-highlight">Market opportunity untapped</div>
+                    <h3>Built for city density</h3>
+                    <p>Turn empty storefronts and office suites into active commerce and community.</p>
+                    <span class="stat-highlight">Higher occupancy velocity</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Solution Section -->
-    <section class="solution-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Our Solution</span>
-                <h2>Protected Owners. Empowered Entrepreneurs.</h2>
-                <p>The missing middle between short-term events and long-term leases</p>
-            </div>
-
-            <div class="solution-grid">
-                <div class="solution-card">
-                    <div class="solution-number">01</div>
-                    <h3>Drives Growth</h3>
-                    <p>Bridge the gap with flexible 1-6 month terms. Perfect for market testing, seasonal needs, or filling vacancy periods.</p>
-                </div>
-                <div class="solution-card">
-                    <div class="solution-number">02</div>
-                    <h3>Maintains Flexibility</h3>
-                    <p>30-day rolling notice for both parties. No long-term commitment, just mutual benefit.</p>
-                </div>
-                <div class="solution-card">
-                    <div class="solution-number">03</div>
-                    <h3>Removes Friction</h3>
-                    <p>Automated contracts, integrated insurance, credit checks, and digital payments. Move in within days, not months.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Platform Features -->
-    <section style="padding: var(--spacing-3xl) 0; background: var(--white);">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Complete Platform</span>
-                <h2>Everything You Need, Built In</h2>
-                <p>From signup to payout, we handle the entire process</p>
-            </div>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
-                <div style="background: var(--background); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--navy-primary);">
-                    <h3 style="margin-bottom: 1rem; color: var(--navy-primary);">For Tenants</h3>
-                    <ul style="list-style: none; line-height: 2;">
-                        <li>✓ Credit check verification</li>
-                        <li>✓ Background screening</li>
-                        <li>✓ Business validation</li>
-                        <li>✓ Secure payment processing</li>
-                        <li>✓ Digital lease signing</li>
-                        <li>✓ Booking dashboard</li>
-                    </ul>
-                    <a href="signup.html?type=tenant" class="btn-primary" style="margin-top: 1.5rem; display: inline-block;">Get Verified →</a>
-                </div>
-
-                <div style="background: var(--background); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--navy-primary);">
-                    <h3 style="margin-bottom: 1rem; color: var(--navy-primary);">For Owners</h3>
-                    <ul style="list-style: none; line-height: 2;">
-                        <li>✓ Multiple property listings</li>
-                        <li>✓ Tenant screening tools</li>
-                        <li>✓ Automated contracts</li>
-                        <li>✓ Instant payouts</li>
-                        <li>✓ Calendar management</li>
-                        <li>✓ Analytics dashboard</li>
-                    </ul>
-                    <a href="signup.html?type=owner" class="btn-primary" style="margin-top: 1.5rem; display: inline-block;">List Your Space →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Spaces -->
     <section class="featured-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Featured Listings</span>
-                <h2>Spaces Available Now</h2>
-                <p>Start browsing mid-term commercial rentals in your area</p>
+                <span class="section-tag">Featured inventory</span>
+                <h2>Discover spaces ready for real business</h2>
+                <p>A curated feed of flexible spaces with predictable terms and transparent pricing.</p>
             </div>
 
             <div class="spaces-grid">
-                <div class="space-card" onclick="window.location.href='property-detail.html?id=FS-001-BB-2026'">
+                <article class="space-card" onclick="window.location.href='property-detail.html?id=FS-001-BB-2026'">
                     <div class="space-image">
                         <span class="space-badge">Featured</span>
                     </div>
                     <div class="space-content">
-                        <div class="space-type">Retail</div>
-                        <h3>Downtown Storefront</h3>
-                        <p class="space-location">📍 Back Bay, Boston</p>
+                        <span class="space-type">Retail</span>
+                        <h3>Downtown Retail Storefront</h3>
+                        <p class="space-location">Back Bay, Boston</p>
                         <div class="space-details">
                             <span>1,200 sq ft</span>
-                            <span>•</span>
-                            <span>Available Now</span>
+                            <span>Available now</span>
                         </div>
                         <div class="space-footer">
-                            <div class="space-price">$3,500<span>/mo</span></div>
-                            <a href="property-detail.html?id=FS-001-BB-2026" class="btn-text">View Details →</a>
+                            <div class="space-price">$3,500 <span>/mo</span></div>
+                            <a class="btn-text" href="property-detail.html?id=FS-001-BB-2026">View details</a>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="space-card" onclick="window.location.href='property-detail.html?id=FS-002-CAM-2026'">
-                    <div class="space-image"></div>
-                    <div class="space-content">
-                        <div class="space-type">Studio</div>
-                        <h3>Creative Studio Space</h3>
-                        <p class="space-location">📍 Cambridge, MA</p>
-                        <div class="space-details">
-                            <span>800 sq ft</span>
-                            <span>•</span>
-                            <span>Available March</span>
-                        </div>
-                        <div class="space-footer">
-                            <div class="space-price">$2,200<span>/mo</span></div>
-                            <a href="property-detail.html?id=FS-002-CAM-2026" class="btn-text">View Details →</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="space-card" onclick="window.location.href='property-detail.html?id=FS-003-SEA-2026'">
+                <article class="space-card" onclick="window.location.href='property-detail.html?id=FS-003-SEA-2026'">
                     <div class="space-image">
-                        <span class="space-badge">Featured</span>
+                        <span class="space-badge">High demand</span>
                     </div>
                     <div class="space-content">
-                        <div class="space-type">Event Space</div>
+                        <span class="space-type">Event</span>
                         <h3>Seaport Pop-Up Venue</h3>
-                        <p class="space-location">📍 Seaport, Boston</p>
+                        <p class="space-location">Seaport, Boston</p>
                         <div class="space-details">
                             <span>2,000 sq ft</span>
-                            <span>•</span>
-                            <span>Available Now</span>
+                            <span>Available now</span>
                         </div>
                         <div class="space-footer">
-                            <div class="space-price">$5,800<span>/mo</span></div>
-                            <a href="property-detail.html?id=FS-003-SEA-2026" class="btn-text">View Details →</a>
+                            <div class="space-price">$5,800 <span>/mo</span></div>
+                            <a class="btn-text" href="property-detail.html?id=FS-003-SEA-2026">View details</a>
                         </div>
                     </div>
-                </div>
+                </article>
+
+                <article class="space-card" onclick="window.location.href='property-detail.html?id=FS-007-NEW-2026'">
+                    <div class="space-image">
+                        <span class="space-badge">Premium</span>
+                    </div>
+                    <div class="space-content">
+                        <span class="space-type">Retail</span>
+                        <h3>Newbury Street Boutique</h3>
+                        <p class="space-location">Back Bay, Boston</p>
+                        <div class="space-details">
+                            <span>1,800 sq ft</span>
+                            <span>Available in 60 days</span>
+                        </div>
+                        <div class="space-footer">
+                            <div class="space-price">$6,500 <span>/mo</span></div>
+                            <a class="btn-text" href="property-detail.html?id=FS-007-NEW-2026">View details</a>
+                        </div>
+                    </div>
+                </article>
             </div>
 
             <div class="cta-center">
-                <a href="browse-spaces.html" class="btn-primary">Browse All Spaces</a>
+                <a href="browse-spaces.html" class="btn-primary">Explore all spaces</a>
             </div>
         </div>
     </section>
 
-    <!-- How It Works -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why FillSpace</span>
+                <h2>The missing marketplace layer between daily and long-term leases</h2>
+            </div>
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-number">01</div>
+                    <h3>Flexible legal terms</h3>
+                    <p>Standardized agreements support short commitments with clear 30-day notice mechanics after the initial term.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">02</div>
+                    <h3>Qualified demand</h3>
+                    <p>Tenants move through verification and business context checks to help owners approve with confidence.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">03</div>
+                    <h3>Built for velocity</h3>
+                    <p>Operators can identify, request, and activate spaces in days rather than waiting months for conventional leasing cycles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="process-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Simple Process</span>
-                <h2>From Listing to Occupancy in Days</h2>
+                <span class="section-tag">How it works</span>
+                <h2>From vacancy to booking in four steps</h2>
             </div>
-
             <div class="process-grid">
                 <div class="process-step">
                     <div class="step-number">1</div>
-                    <h3>Browse & Request</h3>
-                    <p>Find the perfect space and submit your booking request with business details.</p>
+                    <h3>List or search</h3>
+                    <p>Owners publish space details while operators filter by location, size, and timing.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">2</div>
-                    <h3>Get Verified</h3>
-                    <p>Complete credit check, background screening, and business verification in minutes.</p>
+                    <h3>Request + review</h3>
+                    <p>Operators submit booking requests and owners review profile details before approval.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">3</div>
-                    <h3>Owner Approval</h3>
-                    <p>Property owners review your application with full verification reports within 48 hours.</p>
+                    <h3>Sign and schedule</h3>
+                    <p>Both parties align on dates, term length, and payment schedule through the platform.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">4</div>
-                    <h3>Sign & Move In</h3>
-                    <p>Digital contracts, automated insurance, and secure payments. You're ready to go.</p>
+                    <h3>Operate and renew</h3>
+                    <p>Run your concept, monitor performance, and extend if the fit is working.</p>
                 </div>
-            </div>
-
-            <div class="cta-center">
-                <a href="how-it-works.html" class="btn-outline">Learn More About the Process</a>
             </div>
         </div>
     </section>
 
-    <!-- Testimonial -->
     <section class="testimonial-section">
         <div class="container-narrow">
             <div class="testimonial-card">
@@ -326,104 +234,72 @@
                     Filling in our spaces while we look for long-term tenants would provide considerable upside across all our properties.
                 </p>
                 <div class="testimonial-author">
-                    <div class="author-info">
-                        <div class="author-name">Richard Cohen</div>
-                        <div class="author-title">CGI Management</div>
-                        <div class="author-company">1M+ sq ft Commercial Real Estate Portfolio</div>
-                    </div>
+                    <div class="author-name">Richard Cohen</div>
+                    <div class="author-title">CGI Management</div>
+                    <div class="author-company">1M+ sq ft commercial portfolio</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Ready to Turn Vacancy Into Revenue?</h2>
-                <p>Join property owners and entrepreneurs using FillSpace to unlock flexible commercial rentals</p>
+                <h2>Ready to turn vacancy into momentum?</h2>
+                <p>Join FillSpace to launch concepts faster and monetize underused commercial square footage.</p>
                 <div class="cta-buttons">
-                    <a href="signup.html" class="btn-primary btn-lg">Get Started Free</a>
-                    <a href="browse-spaces.html" class="btn-white btn-lg">Browse Spaces</a>
+                    <a href="signup.html" class="btn-primary btn-lg">Create account</a>
+                    <a href="browse-spaces.html" class="btn-outline btn-lg">Browse inventory</a>
                 </div>
-                <p style="margin-top: 2rem; opacity: 0.9; font-size: 0.9375rem;">
-                    Already have an account? <a href="login.html" style="color: white; text-decoration: underline;">Log in</a>
-                </p>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
                     <div class="footer-logo">
-                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <path d="M12 28V18H20V28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 3L4 10V28H12V18H20V28H28V10L16 3Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 28V18H20V28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                         <span>FillSpace</span>
                     </div>
-                    <p>Turning vacancy into revenue through flexible mid-term commercial rentals.</p>
-                    <div style="margin-top: 1.5rem;">
-                        <a href="signup.html" class="btn-primary" style="display: inline-block;">Get Started</a>
-                    </div>
+                    <p>Marketplace for mid-term commercial rentals.</p>
                 </div>
-
                 <div class="footer-col">
-                    <h4>For Property Owners</h4>
+                    <h4>Marketplace</h4>
                     <ul>
-                        <li><a href="list-property.html">List Your Space</a></li>
-                        <li><a href="how-it-works.html">How It Works</a></li>
-                        <li><a href="signup.html?type=owner">Create Account</a></li>
-                        <li><a href="login.html">Owner Login</a></li>
+                        <li><a href="browse-spaces.html">Browse spaces</a></li>
+                        <li><a href="property-detail.html?id=FS-001-BB-2026">Featured listing</a></li>
+                        <li><a href="how-it-works.html">How it works</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-col">
-                    <h4>For Tenants</h4>
+                    <h4>Owners</h4>
                     <ul>
-                        <li><a href="browse-spaces.html">Browse Spaces</a></li>
-                        <li><a href="how-it-works.html">Rental Process</a></li>
-                        <li><a href="signup.html?type=tenant">Create Account</a></li>
-                        <li><a href="login.html">Tenant Login</a></li>
+                        <li><a href="list-property.html">List your property</a></li>
+                        <li><a href="signup.html?type=owner">Create owner account</a></li>
+                        <li><a href="dashboard-owner.html">Owner dashboard</a></li>
                     </ul>
                 </div>
-
                 <div class="footer-col">
                     <h4>Company</h4>
                     <ul>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="#">Contact</a></li>
-                        <li><a href="#">Terms</a></li>
-                        <li><a href="#">Privacy</a></li>
+                        <li><a href="about.html">About FillSpace</a></li>
+                        <li><a href="login.html">Log in</a></li>
+                        <li><a href="signup.html">Sign up</a></li>
                     </ul>
                 </div>
             </div>
-
             <div class="footer-bottom">
                 <p>&copy; 2026 FillSpace, Inc. All rights reserved.</p>
-                <p style="margin-top: 0.5rem;">Built by Elliott Conti | Wellesley High School | DECA 2026</p>
             </div>
         </div>
     </footer>
 
     <script src="auth.js"></script>
     <script src="script.js"></script>
-    <script>
-        // Update nav if user is logged in (safe check)
-        if (typeof FillSpaceAuth !== 'undefined' && FillSpaceAuth.currentUser) {
-            const currentUser = FillSpaceAuth.currentUser;
-            const navCTA = document.getElementById('navCTA');
-            if (navCTA) {
-                const dashboardUrl = currentUser.accountType === 'owner' ? 'dashboard-owner.html' : 'dashboard-tenant.html';
-                navCTA.innerHTML = `
-                    <a href="${dashboardUrl}" class="btn-outline">Dashboard</a>
-                    <button onclick="logout()" class="btn-primary">Log out</button>
-                `;
-            }
-        }
-    </script>
 </body>
 </html>
