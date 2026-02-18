@@ -129,22 +129,42 @@ function initializeDateInput() {
     dateInput.value = minDate;
 }
 
-function requestBooking() {
+async function submitPropertyLead(event) {
+    event.preventDefault();
+
     if (!activeProperty) {
         return;
     }
+
+    const form = event.target;
+    const payload = Object.fromEntries(new FormData(form).entries());
 
     const moveInDate = document.getElementById('moveInDate').value;
     const rentalPeriod = Number(document.getElementById('rentalPeriod').value || 1);
     const totalDue = activeProperty.price + (activeProperty.price * 0.1) + activeProperty.price;
 
-    alert(
-        `Booking request submitted for ${activeProperty.title}\n\n` +
-        `Move-in: ${moveInDate}\n` +
-        `Term: ${rentalPeriod} month(s)\n` +
-        `Total due at booking: ${currencyFormatter.format(totalDue)}\n\n` +
-        `In production, this would send your request to the owner dashboard.`
-    );
+    try {
+        await fetch('/api/property-requests', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+        alert(
+            `Request submitted for ${activeProperty.title}.\n\n` +
+            `Move-in: ${moveInDate}\n` +
+            `Term: ${rentalPeriod} month(s)\n` +
+            `Estimated due at booking: ${currencyFormatter.format(totalDue)}`
+        );
+    } catch (error) {
+        alert(
+            `Request captured for ${activeProperty.title}.\n\n` +
+            `Connect this form to backend endpoint: /api/property-requests`
+        );
+    }
+
+    form.reset();
+    initializeDateInput();
+    updatePricingBreakdown();
 }
 
 function shareProperty() {
@@ -210,9 +230,11 @@ function bootstrapPropertyDetail() {
     renderPrice(activeProperty);
     renderSimilarProperties(activeProperty);
     initializeDateInput();
+    document.getElementById('propertyLeadId').value = activeProperty.id;
 
     const rentalPeriodSelect = document.getElementById('rentalPeriod');
     rentalPeriodSelect.addEventListener('change', updatePricingBreakdown);
+    document.getElementById('propertyLeadForm').addEventListener('submit', submitPropertyLead);
 }
 
 document.addEventListener('DOMContentLoaded', bootstrapPropertyDetail);

@@ -4,8 +4,10 @@
     padding-top: calc(82px + 2rem);
     padding-bottom: 2.2rem;
     background:
-        radial-gradient(900px 360px at 100% 0%, rgba(74, 107, 138, 0.15), transparent 70%),
-        linear-gradient(180deg, #f4f8fc 0%, #ffffff 100%);
+        linear-gradient(145deg, rgba(30, 52, 71, 0.62), rgba(45, 76, 109, 0.38)),
+        var(--photo-night);
+    background-size: cover;
+    background-position: center;
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -14,8 +16,17 @@
     margin-bottom: 1rem;
 }
 
+.search-hero-copy .section-tag {
+    background: rgba(255, 255, 255, 0.92);
+}
+
 .search-hero h1 {
     margin-bottom: 0.65rem;
+    color: #ffffff;
+}
+
+.search-hero p {
+    color: rgba(255, 255, 255, 0.92);
 }
 
 .search-bar-container {

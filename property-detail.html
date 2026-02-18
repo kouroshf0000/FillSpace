@@ -18,14 +18,14 @@
                 <span>FillSpace</span>
             </a>
             <ul class="nav-links">
-                <li><a href="browse-spaces.html" class="active">Find a Space</a></li>
+                <li><a class="active" href="browse-spaces.html">Find a Space</a></li>
                 <li><a href="list-property.html">List Property</a></li>
                 <li><a href="how-it-works.html">How It Works</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
-            <div class="nav-cta" id="navCTA">
-                <a href="login.html" class="btn-outline">Log in</a>
-                <a href="signup.html" class="btn-primary">Sign up</a>
+            <div class="nav-cta">
+                <a href="browse-spaces.html" class="btn-outline">Browse Spaces</a>
+                <a href="list-property.html#list-form" class="btn-primary">List Your Space</a>
             </div>
         </div>
     </nav>
@@ -100,20 +100,8 @@
                     <article class="content-card">
                         <h2>Location</h2>
                         <p id="fullAddress"></p>
-                        <div class="map-placeholder">Map preview</div>
+                        <div class="map-placeholder">Boston area context map</div>
                         <p class="location-description" id="locationDescription"></p>
-                    </article>
-
-                    <article class="content-card">
-                        <h2>Terms</h2>
-                        <ul class="terms-list">
-                            <li>Initial term from 30 to 180 days</li>
-                            <li>Rolling 30-day notice after initial term</li>
-                            <li>One month equivalent security deposit</li>
-                            <li>Tenant verification required</li>
-                            <li>No major buildout without owner approval</li>
-                            <li>Insurance and legal agreement included in flow</li>
-                        </ul>
                     </article>
                 </div>
 
@@ -121,32 +109,49 @@
                     <div class="booking-card">
                         <div class="price-section">
                             <div class="price" id="priceDisplay">$0</div>
-                            <div class="price-label">per month</div>
+                            <div class="price-label">estimated monthly rent</div>
                         </div>
                         <div class="booking-form">
-                            <div class="form-group">
-                                <label for="moveInDate">Move-in date</label>
-                                <input type="date" id="moveInDate" class="date-input">
-                            </div>
-                            <div class="form-group">
-                                <label for="rentalPeriod">Rental period</label>
-                                <select id="rentalPeriod" class="select-input">
-                                    <option value="1">1 month</option>
-                                    <option value="2">2 months</option>
-                                    <option value="3">3 months</option>
-                                    <option value="4">4 months</option>
-                                    <option value="5">5 months</option>
-                                    <option value="6">6 months</option>
-                                </select>
-                            </div>
-                            <div class="pricing-breakdown">
-                                <div class="breakdown-row"><span>Monthly rent</span><span id="monthlyRent">$0</span></div>
-                                <div class="breakdown-row"><span>FillSpace fee (10%)</span><span id="serviceFee">$0</span></div>
-                                <div class="breakdown-row"><span>Security deposit</span><span id="securityDeposit">$0</span></div>
-                                <div class="breakdown-row total"><span>Total due at booking</span><span id="totalDue">$0</span></div>
-                            </div>
-                            <button class="btn-primary btn-lg booking-btn" onclick="requestBooking()">Request booking</button>
-                            <p class="booking-note">No charge until owner approval.</p>
+                            <h4 style="margin-bottom:0.5rem;">Request this space</h4>
+                            <p style="font-size:0.84rem; color:var(--text-secondary); margin-bottom:0.75rem;">Submit this form and we will follow up from backend operations.</p>
+                            <form id="propertyLeadForm">
+                                <input type="hidden" id="propertyLeadId" name="propertyId" value="">
+                                <div class="form-group">
+                                    <label for="leadName">Full name</label>
+                                    <input type="text" id="leadName" name="name" required class="date-input">
+                                </div>
+                                <div class="form-group">
+                                    <label for="leadEmail">Email</label>
+                                    <input type="email" id="leadEmail" name="email" required class="date-input">
+                                </div>
+                                <div class="form-group">
+                                    <label for="leadPhone">Phone</label>
+                                    <input type="tel" id="leadPhone" name="phone" required class="date-input">
+                                </div>
+                                <div class="form-group">
+                                    <label for="moveInDate">Desired move-in</label>
+                                    <input type="date" id="moveInDate" name="moveInDate" class="date-input">
+                                </div>
+                                <div class="form-group">
+                                    <label for="rentalPeriod">Term length</label>
+                                    <select id="rentalPeriod" name="rentalPeriod" class="select-input">
+                                        <option value="1">1 month</option>
+                                        <option value="2">2 months</option>
+                                        <option value="3">3 months</option>
+                                        <option value="4">4 months</option>
+                                        <option value="5">5 months</option>
+                                        <option value="6">6 months</option>
+                                    </select>
+                                </div>
+                                <div class="pricing-breakdown">
+                                    <div class="breakdown-row"><span>Monthly rent</span><span id="monthlyRent">$0</span></div>
+                                    <div class="breakdown-row"><span>FillSpace fee (10%)</span><span id="serviceFee">$0</span></div>
+                                    <div class="breakdown-row"><span>Security deposit</span><span id="securityDeposit">$0</span></div>
+                                    <div class="breakdown-row total"><span>Estimated due at booking</span><span id="totalDue">$0</span></div>
+                                </div>
+                                <button type="submit" class="btn-primary btn-lg booking-btn">Submit request</button>
+                            </form>
+                            <p class="booking-note">No payment processed on this page.</p>
                         </div>
 
                         <div class="owner-info">
@@ -168,7 +173,7 @@
 
     <section class="similar-properties">
         <div class="container">
-            <h2>Similar spaces nearby</h2>
+            <h2>Similar Boston listings</h2>
             <div class="spaces-grid" id="similarSpaces"></div>
         </div>
     </section>
@@ -184,27 +189,26 @@
                         </svg>
                         <span>FillSpace</span>
                     </div>
-                    <p>Mid-term commercial rental marketplace.</p>
+                    <p>Boston-focused marketplace for mid-term commercial rentals.</p>
                 </div>
                 <div class="footer-col">
                     <h4>Marketplace</h4>
                     <ul>
                         <li><a href="browse-spaces.html">Browse spaces</a></li>
+                        <li><a href="list-property.html#list-form">List property</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Guides</h4>
+                    <ul>
                         <li><a href="how-it-works.html">How it works</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Owners</h4>
-                    <ul>
-                        <li><a href="list-property.html">List property</a></li>
-                        <li><a href="dashboard-owner.html">Owner dashboard</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Company</h4>
-                    <ul>
                         <li><a href="about.html">About</a></li>
-                        <li><a href="signup.html">Sign up</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Home</h4>
+                    <ul>
+                        <li><a href="index.html">Homepage</a></li>
                     </ul>
                 </div>
             </div>
@@ -214,7 +218,6 @@
         </div>
     </footer>
 
-    <script src="auth.js"></script>
     <script src="property-data.js"></script>
     <script src="property-detail.js"></script>
     <script src="script.js"></script>

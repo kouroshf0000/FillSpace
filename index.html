@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FillSpace | Mid-Term Commercial Rental Marketplace</title>
+    <title>FillSpace | Boston Mid-Term Commercial Rentals</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,9 +22,9 @@
                 <li><a href="how-it-works.html">How It Works</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
-            <div class="nav-cta" id="navCTA">
-                <a href="login.html" class="btn-outline">Log in</a>
-                <a href="signup.html" class="btn-primary">Sign up</a>
+            <div class="nav-cta">
+                <a href="browse-spaces.html" class="btn-outline">Browse Spaces</a>
+                <a href="list-property.html#list-form" class="btn-primary">List Your Space</a>
             </div>
         </div>
     </nav>
@@ -32,28 +32,27 @@
     <section class="hero">
         <div class="hero-content">
             <div class="hero-text">
-                <p class="hero-subtitle">The mid-term layer of commercial real estate</p>
-                <h1 class="hero-title">Find or fill commercial space in 1-6 month terms.</h1>
+                <p class="hero-subtitle">Boston-focused commercial marketplace</p>
+                <h1 class="hero-title">The easiest way to rent or list mid-term commercial space.</h1>
                 <p class="hero-description">
-                    FillSpace helps property owners monetize vacancy while giving operators flexible leases
-                    to launch, test, and grow physical experiences.
+                    FillSpace connects operators and owners in Boston with clear 1-6 month commercial terms, fast response cycles, and simple request forms.
                 </p>
                 <div class="hero-buttons">
-                    <a href="browse-spaces.html" class="btn-primary btn-lg">Browse spaces</a>
-                    <a href="list-property.html" class="btn-secondary btn-lg">List your property</a>
+                    <a href="browse-spaces.html" class="btn-primary btn-lg">Find a space</a>
+                    <a href="list-property.html#list-form" class="btn-secondary btn-lg">List a property</a>
                 </div>
                 <div class="hero-stats">
                     <div class="stat">
-                        <span class="stat-number">6.2 months</span>
-                        <span class="stat-label">average time to fill traditional vacancy</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">$51,000</span>
-                        <span class="stat-label">average loss per vacancy cycle</span>
-                    </div>
-                    <div class="stat">
                         <span class="stat-number">1-6 months</span>
-                        <span class="stat-label">flexible lease terms for operators</span>
+                        <span class="stat-label">Flexible commercial terms</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">Boston-first</span>
+                        <span class="stat-label">Neighborhood-level inventory</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">Form-based flow</span>
+                        <span class="stat-label">Fast handoff to backend ops</span>
                     </div>
                 </div>
             </div>
@@ -61,36 +60,10 @@
                 <div class="hero-card">
                     <div class="property-image-placeholder"></div>
                     <div class="property-info">
-                        <h4>Back Bay Storefront</h4>
-                        <p>1,200 sq ft • Retail • Available now</p>
+                        <h4>Back Bay storefront</h4>
+                        <p>Street frontage, high foot traffic, ready for fast launch.</p>
                         <div class="property-price">$3,500 <span>/ month</span></div>
-                        <div class="hero-buttons" style="margin-top: 0.9rem;">
-                            <a href="property-detail.html?id=FS-001-BB-2026" class="btn-primary">View listing</a>
-                            <a href="browse-spaces.html" class="btn-outline">Explore all</a>
-                        </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="problem-section" style="padding-top: 2.2rem; padding-bottom: 2.2rem;">
-        <div class="container">
-            <div class="problem-grid">
-                <div class="problem-card">
-                    <h3>Built for property owners</h3>
-                    <p>Generate revenue between long-term tenants without taking on multi-year risk.</p>
-                    <span class="stat-highlight">Owner-controlled approvals</span>
-                </div>
-                <div class="problem-card">
-                    <h3>Built for operators</h3>
-                    <p>Launch pop-ups, test neighborhoods, or run seasonal concepts with lower commitment.</p>
-                    <span class="stat-highlight">Fast move-in timelines</span>
-                </div>
-                <div class="problem-card">
-                    <h3>Built for city density</h3>
-                    <p>Turn empty storefronts and office suites into active commerce and community.</p>
-                    <span class="stat-highlight">Higher occupancy velocity</span>
                 </div>
             </div>
         </div>
@@ -99,18 +72,17 @@
     <section class="featured-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Featured inventory</span>
-                <h2>Discover spaces ready for real business</h2>
-                <p>A curated feed of flexible spaces with predictable terms and transparent pricing.</p>
+                <span class="section-tag">Featured spaces</span>
+                <h2>Boston listings ready for operators now</h2>
+                <p>Browse curated options across Back Bay, Seaport, Cambridge, and Downtown.</p>
             </div>
-
             <div class="spaces-grid">
                 <article class="space-card" onclick="window.location.href='property-detail.html?id=FS-001-BB-2026'">
                     <div class="space-image">
-                        <span class="space-badge">Featured</span>
+                        <span class="space-badge">Back Bay</span>
                     </div>
                     <div class="space-content">
-                        <span class="space-type">Retail</span>
+                        <div class="space-type">Retail</div>
                         <h3>Downtown Retail Storefront</h3>
                         <p class="space-location">Back Bay, Boston</p>
                         <div class="space-details">
@@ -119,17 +91,16 @@
                         </div>
                         <div class="space-footer">
                             <div class="space-price">$3,500 <span>/mo</span></div>
-                            <a class="btn-text" href="property-detail.html?id=FS-001-BB-2026">View details</a>
+                            <a class="btn-text" href="property-detail.html?id=FS-001-BB-2026">View</a>
                         </div>
                     </div>
                 </article>
-
                 <article class="space-card" onclick="window.location.href='property-detail.html?id=FS-003-SEA-2026'">
                     <div class="space-image">
-                        <span class="space-badge">High demand</span>
+                        <span class="space-badge">Seaport</span>
                     </div>
                     <div class="space-content">
-                        <span class="space-type">Event</span>
+                        <div class="space-type">Event</div>
                         <h3>Seaport Pop-Up Venue</h3>
                         <p class="space-location">Seaport, Boston</p>
                         <div class="space-details">
@@ -138,33 +109,31 @@
                         </div>
                         <div class="space-footer">
                             <div class="space-price">$5,800 <span>/mo</span></div>
-                            <a class="btn-text" href="property-detail.html?id=FS-003-SEA-2026">View details</a>
+                            <a class="btn-text" href="property-detail.html?id=FS-003-SEA-2026">View</a>
                         </div>
                     </div>
                 </article>
-
-                <article class="space-card" onclick="window.location.href='property-detail.html?id=FS-007-NEW-2026'">
+                <article class="space-card" onclick="window.location.href='property-detail.html?id=FS-011-BB-2026'">
                     <div class="space-image">
-                        <span class="space-badge">Premium</span>
+                        <span class="space-badge">Office</span>
                     </div>
                     <div class="space-content">
-                        <span class="space-type">Retail</span>
-                        <h3>Newbury Street Boutique</h3>
-                        <p class="space-location">Back Bay, Boston</p>
+                        <div class="space-type">Office</div>
+                        <h3>Modern Office Suite</h3>
+                        <p class="space-location">Copley / Back Bay</p>
                         <div class="space-details">
-                            <span>1,800 sq ft</span>
-                            <span>Available in 60 days</span>
+                            <span>1,400 sq ft</span>
+                            <span>Available now</span>
                         </div>
                         <div class="space-footer">
-                            <div class="space-price">$6,500 <span>/mo</span></div>
-                            <a class="btn-text" href="property-detail.html?id=FS-007-NEW-2026">View details</a>
+                            <div class="space-price">$4,800 <span>/mo</span></div>
+                            <a class="btn-text" href="property-detail.html?id=FS-011-BB-2026">View</a>
                         </div>
                     </div>
                 </article>
             </div>
-
             <div class="cta-center">
-                <a href="browse-spaces.html" class="btn-primary">Explore all spaces</a>
+                <a href="browse-spaces.html" class="btn-primary">View all listings</a>
             </div>
         </div>
     </section>
@@ -172,86 +141,50 @@
     <section class="solution-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Why FillSpace</span>
-                <h2>The missing marketplace layer between daily and long-term leases</h2>
-            </div>
-            <div class="solution-grid">
-                <div class="solution-card">
-                    <div class="solution-number">01</div>
-                    <h3>Flexible legal terms</h3>
-                    <p>Standardized agreements support short commitments with clear 30-day notice mechanics after the initial term.</p>
-                </div>
-                <div class="solution-card">
-                    <div class="solution-number">02</div>
-                    <h3>Qualified demand</h3>
-                    <p>Tenants move through verification and business context checks to help owners approve with confidence.</p>
-                </div>
-                <div class="solution-card">
-                    <div class="solution-number">03</div>
-                    <h3>Built for velocity</h3>
-                    <p>Operators can identify, request, and activate spaces in days rather than waiting months for conventional leasing cycles.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="process-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">How it works</span>
-                <h2>From vacancy to booking in four steps</h2>
+                <span class="section-tag">How FillSpace works</span>
+                <h2>Simple, fast, and backend-ready</h2>
             </div>
             <div class="process-grid">
-                <div class="process-step">
+                <article class="process-step">
                     <div class="step-number">1</div>
-                    <h3>List or search</h3>
-                    <p>Owners publish space details while operators filter by location, size, and timing.</p>
-                </div>
-                <div class="process-step">
+                    <h3>Browse or list</h3>
+                    <p>Users navigate inventory or submit property details through straightforward forms.</p>
+                </article>
+                <article class="process-step">
                     <div class="step-number">2</div>
-                    <h3>Request + review</h3>
-                    <p>Operators submit booking requests and owners review profile details before approval.</p>
-                </div>
-                <div class="process-step">
+                    <h3>Submit request</h3>
+                    <p>Each request captures lead details and rental intent for backend follow-up.</p>
+                </article>
+                <article class="process-step">
                     <div class="step-number">3</div>
-                    <h3>Sign and schedule</h3>
-                    <p>Both parties align on dates, term length, and payment schedule through the platform.</p>
-                </div>
-                <div class="process-step">
-                    <div class="step-number">4</div>
-                    <h3>Operate and renew</h3>
-                    <p>Run your concept, monitor performance, and extend if the fit is working.</p>
-                </div>
+                    <h3>Backend handoff</h3>
+                    <p>Your ops team handles qualification, approvals, and paperwork behind the scenes.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <section class="testimonial-section">
+    <section class="problem-section">
         <div class="container-narrow">
-            <div class="testimonial-card">
-                <div class="quote-mark">"</div>
-                <p class="testimonial-quote">
-                    Filling in our spaces while we look for long-term tenants would provide considerable upside across all our properties.
-                </p>
-                <div class="testimonial-author">
-                    <div class="author-name">Richard Cohen</div>
-                    <div class="author-title">CGI Management</div>
-                    <div class="author-company">1M+ sq ft commercial portfolio</div>
-                </div>
+            <div class="section-header">
+                <span class="section-tag">Need help fast?</span>
+                <h2>Tell us what space you need</h2>
+                <p>Submit your requirements and we will match you with relevant Boston listings.</p>
             </div>
-        </div>
-    </section>
-
-    <section class="cta-section">
-        <div class="container">
-            <div class="cta-content">
-                <h2>Ready to turn vacancy into momentum?</h2>
-                <p>Join FillSpace to launch concepts faster and monetize underused commercial square footage.</p>
-                <div class="cta-buttons">
-                    <a href="signup.html" class="btn-primary btn-lg">Create account</a>
-                    <a href="browse-spaces.html" class="btn-outline btn-lg">Browse inventory</a>
-                </div>
-            </div>
+            <article class="problem-card">
+                <form id="spaceInquiryForm">
+                    <div style="display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:0.75rem;">
+                        <input type="text" name="name" placeholder="Full name" required style="padding:0.66rem 0.78rem;">
+                        <input type="email" name="email" placeholder="Email" required style="padding:0.66rem 0.78rem;">
+                    </div>
+                    <div style="display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:0.75rem; margin-top:0.75rem;">
+                        <input type="tel" name="phone" placeholder="Phone" required style="padding:0.66rem 0.78rem;">
+                        <input type="text" name="location" placeholder="Preferred neighborhood" style="padding:0.66rem 0.78rem;">
+                    </div>
+                    <textarea name="notes" rows="3" placeholder="Tell us your budget, square footage, and timeline." style="width:100%; margin-top:0.75rem; padding:0.66rem 0.78rem;"></textarea>
+                    <button type="submit" class="btn-primary btn-lg" style="margin-top:0.75rem; width:100%;">Submit space request</button>
+                </form>
+            </article>
         </div>
     </section>
 
@@ -266,30 +199,27 @@
                         </svg>
                         <span>FillSpace</span>
                     </div>
-                    <p>Marketplace for mid-term commercial rentals.</p>
+                    <p>Boston-focused marketplace for mid-term commercial rentals.</p>
                 </div>
                 <div class="footer-col">
                     <h4>Marketplace</h4>
                     <ul>
                         <li><a href="browse-spaces.html">Browse spaces</a></li>
                         <li><a href="property-detail.html?id=FS-001-BB-2026">Featured listing</a></li>
-                        <li><a href="how-it-works.html">How it works</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h4>Owners</h4>
                     <ul>
-                        <li><a href="list-property.html">List your property</a></li>
-                        <li><a href="signup.html?type=owner">Create owner account</a></li>
-                        <li><a href="dashboard-owner.html">Owner dashboard</a></li>
+                        <li><a href="list-property.html">List property</a></li>
+                        <li><a href="list-property.html#list-form">Submit property form</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h4>Company</h4>
                     <ul>
-                        <li><a href="about.html">About FillSpace</a></li>
-                        <li><a href="login.html">Log in</a></li>
-                        <li><a href="signup.html">Sign up</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="how-it-works.html">How it works</a></li>
                     </ul>
                 </div>
             </div>
@@ -299,7 +229,23 @@
         </div>
     </footer>
 
-    <script src="auth.js"></script>
     <script src="script.js"></script>
+    <script>
+        document.getElementById('spaceInquiryForm').addEventListener('submit', async function(event) {
+            event.preventDefault();
+            const formData = Object.fromEntries(new FormData(event.target).entries());
+            try {
+                await fetch('/api/space-inquiries', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+                alert('Request received. Our team will follow up shortly.');
+            } catch (error) {
+                alert('Request captured. Connect this form to your backend endpoint: /api/space-inquiries');
+            }
+            event.target.reset();
+        });
+    </script>
 </body>
 </html>

@@ -24,8 +24,8 @@
                 <li><a href="about.html">About</a></li>
             </ul>
             <div class="nav-cta">
-                <a href="login.html" class="btn-outline">Log in</a>
-                <a href="signup.html" class="btn-primary">Sign up</a>
+                <a href="browse-spaces.html" class="btn-outline">Browse Spaces</a>
+                <a href="list-property.html#list-form" class="btn-primary">List Your Space</a>
             </div>
         </div>
     </nav>
@@ -33,17 +33,17 @@
     <section class="search-hero">
         <div class="container">
             <div class="search-hero-copy">
-                <span class="section-tag">Marketplace</span>
-                <h1>Browse mid-term commercial rentals</h1>
-                <p>Filter by neighborhood, budget, and timing to find your next space.</p>
+                <span class="section-tag">Boston listings</span>
+                <h1>Find your next commercial space</h1>
+                <p>Use filters to quickly narrow by neighborhood, type, and monthly rent.</p>
             </div>
             <div class="search-bar-container">
                 <div class="search-bar">
                     <div class="search-input-group">
-                        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
                             <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM19 19l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                         </svg>
-                        <input type="text" id="searchInput" placeholder="Search by neighborhood, type, or keyword">
+                        <input type="text" id="searchInput" placeholder="Search by neighborhood, type, keyword">
                     </div>
                     <button class="btn-primary" onclick="performSearch()">Search</button>
                 </div>
@@ -61,31 +61,31 @@
                     </div>
 
                     <div class="filter-group">
-                        <h4>Space type</h4>
+                        <h4>Type</h4>
                         <label class="checkbox-label"><input type="checkbox" name="type" value="retail" onchange="applyFilters()"><span>Retail storefront</span></label>
-                        <label class="checkbox-label"><input type="checkbox" name="type" value="office" onchange="applyFilters()"><span>Office space</span></label>
+                        <label class="checkbox-label"><input type="checkbox" name="type" value="office" onchange="applyFilters()"><span>Office</span></label>
                         <label class="checkbox-label"><input type="checkbox" name="type" value="event" onchange="applyFilters()"><span>Event venue</span></label>
-                        <label class="checkbox-label"><input type="checkbox" name="type" value="studio" onchange="applyFilters()"><span>Creative studio</span></label>
+                        <label class="checkbox-label"><input type="checkbox" name="type" value="studio" onchange="applyFilters()"><span>Studio</span></label>
                         <label class="checkbox-label"><input type="checkbox" name="type" value="restaurant" onchange="applyFilters()"><span>Restaurant</span></label>
                     </div>
 
                     <div class="filter-group">
-                        <h4>Monthly price</h4>
+                        <h4>Monthly rent</h4>
                         <div class="price-inputs">
                             <input type="number" id="minPrice" placeholder="Min" onchange="applyFilters()">
                             <span>to</span>
                             <input type="number" id="maxPrice" placeholder="Max" onchange="applyFilters()">
                         </div>
                         <div class="price-presets">
-                            <button class="price-tag" onclick="setPriceRange(0, 2000)">Under $2k</button>
-                            <button class="price-tag" onclick="setPriceRange(2000, 5000)">$2k - $5k</button>
-                            <button class="price-tag" onclick="setPriceRange(5000, 8000)">$5k - $8k</button>
+                            <button class="price-tag" onclick="setPriceRange(0, 2500)">Under $2.5k</button>
+                            <button class="price-tag" onclick="setPriceRange(2500, 5000)">$2.5k-$5k</button>
+                            <button class="price-tag" onclick="setPriceRange(5000, 8000)">$5k-$8k</button>
                             <button class="price-tag" onclick="setPriceRange(8000, 999999)">$8k+</button>
                         </div>
                     </div>
 
                     <div class="filter-group">
-                        <h4>Square footage</h4>
+                        <h4>Square feet</h4>
                         <div class="price-inputs">
                             <input type="number" id="minSqft" placeholder="Min" onchange="applyFilters()">
                             <span>to</span>
@@ -94,7 +94,7 @@
                     </div>
 
                     <div class="filter-group">
-                        <h4>Location</h4>
+                        <h4>Neighborhood</h4>
                         <label class="checkbox-label"><input type="checkbox" name="location" value="back-bay" onchange="applyFilters()"><span>Back Bay</span></label>
                         <label class="checkbox-label"><input type="checkbox" name="location" value="seaport" onchange="applyFilters()"><span>Seaport</span></label>
                         <label class="checkbox-label"><input type="checkbox" name="location" value="cambridge" onchange="applyFilters()"><span>Cambridge</span></label>
@@ -120,7 +120,7 @@
 
                 <div class="results-container">
                     <div class="results-header">
-                        <div class="results-count"><span id="resultsCount">0</span> spaces available</div>
+                        <div class="results-count"><span id="resultsCount">12</span> spaces available</div>
                         <div class="sort-dropdown">
                             <label for="sortSelect">Sort by</label>
                             <select id="sortSelect" onchange="applySorting()">
@@ -136,13 +136,35 @@
                     <div class="spaces-grid" id="spacesGrid"></div>
                     <div class="pagination">
                         <button class="btn-outline" disabled>Previous</button>
-                        <div class="page-numbers">
-                            <button class="page-btn active">1</button>
-                        </div>
+                        <div class="page-numbers"><button class="page-btn active">1</button></div>
                         <button class="btn-outline" disabled>Next</button>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section class="solution-section">
+        <div class="container-narrow">
+            <div class="section-header">
+                <span class="section-tag">Need matching help?</span>
+                <h2>Send a quick leasing request</h2>
+                <p>Share your requirements and we will route options through your backend workflow.</p>
+            </div>
+            <article class="problem-card">
+                <form id="browseLeadForm">
+                    <div style="display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:0.75rem;">
+                        <input type="text" name="name" required placeholder="Full name" style="padding:0.66rem 0.78rem;">
+                        <input type="email" name="email" required placeholder="Email" style="padding:0.66rem 0.78rem;">
+                    </div>
+                    <div style="display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:0.75rem; margin-top:0.75rem;">
+                        <input type="tel" name="phone" required placeholder="Phone" style="padding:0.66rem 0.78rem;">
+                        <input type="text" name="budget" placeholder="Monthly budget" style="padding:0.66rem 0.78rem;">
+                    </div>
+                    <textarea name="notes" rows="3" placeholder="Type of space, neighborhood, and timeline." style="width:100%; margin-top:0.75rem; padding:0.66rem 0.78rem;"></textarea>
+                    <button type="submit" class="btn-primary btn-lg" style="margin-top:0.75rem; width:100%;">Submit request</button>
+                </form>
+            </article>
         </div>
     </section>
 
@@ -157,28 +179,27 @@
                         </svg>
                         <span>FillSpace</span>
                     </div>
-                    <p>Flexible commercial rental marketplace for owners and operators.</p>
+                    <p>Boston-focused marketplace for mid-term commercial rentals.</p>
                 </div>
                 <div class="footer-col">
                     <h4>Marketplace</h4>
                     <ul>
                         <li><a href="browse-spaces.html">Browse spaces</a></li>
-                        <li><a href="how-it-works.html">How it works</a></li>
+                        <li><a href="property-detail.html?id=FS-001-BB-2026">Featured listing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Owners</h4>
+                    <ul>
+                        <li><a href="list-property.html#list-form">List property</a></li>
+                        <li><a href="list-property.html">Owner intake form</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
                         <li><a href="about.html">About</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Get started</h4>
-                    <ul>
-                        <li><a href="signup.html">Create account</a></li>
-                        <li><a href="login.html">Log in</a></li>
-                        <li><a href="list-property.html">List property</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="mailto:hello@fillspace.com">hello@fillspace.com</a></li>
+                        <li><a href="how-it-works.html">How it works</a></li>
                     </ul>
                 </div>
             </div>
@@ -191,5 +212,22 @@
     <script src="property-data.js"></script>
     <script src="browse.js"></script>
     <script src="script.js"></script>
+    <script>
+        document.getElementById('browseLeadForm').addEventListener('submit', async function(event) {
+            event.preventDefault();
+            const formData = Object.fromEntries(new FormData(event.target).entries());
+            try {
+                await fetch('/api/space-inquiries', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+                alert('Request submitted. We will contact you shortly.');
+            } catch (error) {
+                alert('Connect this form to your backend endpoint: /api/space-inquiries');
+            }
+            event.target.reset();
+        });
+    </script>
 </body>
 </html>
