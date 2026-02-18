@@ -63,11 +63,14 @@ let currentUser = JSON.parse(localStorage.getItem('fillspace_current_user') || '
 // Account type management
 let selectedAccountType = 'tenant';
 
-function switchAccountType(type) {
+function switchAccountType(type, buttonEl) {
     selectedAccountType = type;
     const buttons = document.querySelectorAll('.toggle-btn');
     buttons.forEach(btn => btn.classList.remove('active'));
-    event.target.classList.add('active');
+    const activeButton = buttonEl || (typeof event !== 'undefined' ? event.target : null);
+    if (activeButton) {
+        activeButton.classList.add('active');
+    }
 }
 
 function selectAccountType(type) {
